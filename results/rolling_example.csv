@@ -1,0 +1,11 @@
+day,days_left,true,report,b_Low,b_Med,b_High,action
+1,10,Low,Low,0.79,0.16,0.05,Intense
+2,9,Low,Med,0.34,0.61,0.04,Intense
+3,8,Med,Low,0.67,0.3,0.02,Intense
+4,7,Med,Med,0.26,0.71,0.03,Intense
+5,6,Med,Med,0.07,0.87,0.05,Moderate
+6,5,Med,Med,0.02,0.93,0.05,Moderate
+7,4,Med,Med,0.01,0.95,0.05,Moderate
+8,3,Med,Med,0.0,0.95,0.05,Moderate
+9,2,High,High,0.0,0.54,0.46,Light
+10,1,High,High,0.0,0.18,0.82,Light
